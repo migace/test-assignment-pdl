@@ -1,3 +1,7 @@
+import { useCallback } from "react";
+
+import { useAsync } from "../../hooks/useAsync";
+import { fetchDashboard } from "../api/dashboard";
 import type { DashboardData } from "../types/dashboard";
 
 type UseDashboardResult = {
@@ -7,13 +11,13 @@ type UseDashboardResult = {
   refetch: () => void;
 };
 
+/**
+ * Loads the dashboard data from the mock API and exposes loading / error state
+ * plus a `refetch` trigger. Thin adapter over the shared {@link useAsync}.
+ */
 export function useDashboard(): UseDashboardResult {
-  // TODO: Implement the useDashboard hook
+  const load = useCallback(() => fetchDashboard(), []);
+  const { data, isLoading, error, refetch } = useAsync(load);
 
-  return {
-    dashboard: null,
-    isLoading: false,
-    error: null,
-    refetch: () => {},
-  };
+  return { dashboard: data, isLoading, error, refetch };
 }
