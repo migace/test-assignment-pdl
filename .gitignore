@@ -5,3 +5,6 @@
 # React Router
 /.react-router/
 /build/
+
+# This project uses pnpm — never commit an npm lockfile
+package-lock.json
