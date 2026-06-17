@@ -9,48 +9,16 @@ import {
   Typography,
   UserArea,
   ZvooveBrand,
-  type BreadcrumbsItem,
   type ListMenuItem,
 } from "@zvoove/unity-ui";
 
 import { useSharedUserArea } from "./useSharedUserArea";
 import { useSidebarOpen } from "./useSidebarOpen";
-
-function getActiveItemId(
-  pathname: string,
-  menuItems: ListMenuItem<typeof Link>[],
-): string {
-  if (pathname === "/" || pathname === "") return "home";
-  const firstSlug = pathname.split("/")[1] || "";
-  return menuItems.find((item) => item.id === firstSlug)?.id ?? "home";
-}
-
-function getBreadcrumbItems(
-  pathname: string,
-  t: (key: string) => string,
-): BreadcrumbsItem<typeof Link>[] {
-  if (pathname === "/" || pathname === "") {
-    return [{ label: t("nav.home"), to: "/" }];
-  }
-
-  if (pathname.startsWith("/users")) {
-    return [
-      { label: t("nav.home"), to: "/" },
-      { label: t("nav.users"), to: "/users" },
-    ];
-  }
-
-  return [{ label: t("nav.home"), to: "/" }];
-}
-
-function formatHeaderDate(date: Date, language: string): string {
-  return new Intl.DateTimeFormat(language, {
-    weekday: "long",
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-  }).format(date);
-}
+import {
+  formatHeaderDate,
+  getActiveItemId,
+  getBreadcrumbItems,
+} from "./utils";
 
 const Layout = ({ children }: { children: React.ReactNode }) => {
   const { t, i18n } = useTranslation();
@@ -68,7 +36,7 @@ const Layout = ({ children }: { children: React.ReactNode }) => {
 
   return (
     <div className="h-dvh bg-background grid grid-rows-[48px_1fr] tablet:flex tablet:flex-col w-full">
-      <div className="h-[48px] pl-[38px] pr-sm flex items-center justify-between tablet:hidden">
+      <div className="h-[48px] pl-9.5 pr-sm flex items-center justify-between tablet:hidden">
         <div className="flex items-center gap-xs">
           <ZvooveBrand iconSize={18} nameHeight={10} />
         </div>

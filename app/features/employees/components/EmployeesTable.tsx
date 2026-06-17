@@ -9,10 +9,7 @@ import {
 } from "@zvoove/unity-ui";
 
 import type { Employee } from "../../../mocked/types/employee";
-import type {
-  SortColumn,
-  SortState,
-} from "../hooks/useEmployeeFilters";
+import type { SortColumn, SortState } from "../hooks/useEmployeeFilters";
 import { EMPLOYEE_COLUMNS, type EmployeeColumnId } from "../lib/columns";
 import { EmployeeRowActions } from "./EmployeeRowActions";
 import { EmployeeStatusTag } from "./EmployeeStatusTag";
@@ -47,7 +44,7 @@ export function EmployeesTable({
   onEdit,
   onView,
   onDelete,
-}: EmployeesTableProps) {
+}: Readonly<EmployeesTableProps>) {
   const { t } = useTranslation();
 
   const columns: TableColumnProps[] = useMemo(
@@ -107,7 +104,9 @@ export function EmployeesTable({
       actions={actions}
       hiddenColumns={hiddenColumns}
       emptyState={t("employees.table.empty")}
-      orderBy={sort ? { column: sort.column, direction: sort.direction } : undefined}
+      orderBy={
+        sort ? { column: sort.column, direction: sort.direction } : undefined
+      }
       onOrderByChange={({ columnId, direction }) => {
         onSortChange(
           direction === "none"
