@@ -1,5 +1,10 @@
 # Findings — analiza repozytorium (ustalenia przed implementacją)
 
+> **Historical session record — not current truth.** Describes the starter repo
+> before implementation. For the current app and how to extend it, read
+> [README.md](./README.md) → [architecture.md](./architecture.md) /
+> [recipes.md](./recipes.md) / [conventions.md](./conventions.md).
+
 > Dokument roboczy. Spisane fakty o kodzie i decyzje, na których opiera się plan
 > ([01-plan.md](./01-plan.md)). Trzymane w repo dla transparentności pracy z AI.
 

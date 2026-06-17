@@ -1,5 +1,9 @@
 # Verification
 
+> **Historical session record — not current truth.** Snapshot of how the original
+> implementation was verified. For current conventions and the per-change checklist,
+> read [conventions.md](./conventions.md).
+
 Results of verifying the implementation (date: 2026-06-16).
 
 ## Static checks

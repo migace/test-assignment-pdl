@@ -1,5 +1,10 @@
 # Plan implementacji
 
+> **Historical session record — not current truth.** This is the plan that was
+> executed; the app now exists. For the current architecture and how to extend it,
+> read [README.md](./README.md) → [architecture.md](./architecture.md) /
+> [recipes.md](./recipes.md).
+
 > Cel: rozwiązanie na poziomie *principal* — czytelna architektura, separacja
 > warstw, typy, i18n, stany loading/error/empty, responsywność i wybrane bonusy.
 > Kontekst i decyzje: [00-findings.md](./00-findings.md).
