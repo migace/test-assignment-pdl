@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { useMemo, type ReactNode } from "react";
 import { useTranslation } from "react-i18next";
 import {
   Avatar,
@@ -50,44 +50,52 @@ export function EmployeesTable({
 }: EmployeesTableProps) {
   const { t } = useTranslation();
 
-  const columns: TableColumnProps[] = EMPLOYEE_COLUMNS.map((column) => ({
-    id: column.id,
-    label: t(column.labelKey),
-    orderable: column.orderable,
-    align: column.align,
-  }));
+  const columns: TableColumnProps[] = useMemo(
+    () =>
+      EMPLOYEE_COLUMNS.map((column) => ({
+        id: column.id,
+        label: t(column.labelKey),
+        orderable: column.orderable,
+        align: column.align,
+      })),
+    [t],
+  );
 
-  const data = employees.map((employee) => ({
-    id: employee.id,
-    name: (
-      <Stack direction="row" gap="sm" align="center">
-        <Avatar
-          name={`${employee.vorname} ${employee.nachname}`}
-          image={employee.image}
-          type={employee.image ? "image" : "initials"}
-          size="sm"
-        />
-        <Typography variant="body" size="md">
-          {employee.nachname}
-        </Typography>
-      </Stack>
-    ),
-    vorname: employee.vorname,
-    beruf: employee.beruf,
-    telefon: employee.telefon,
-    plz: employee.plz,
-    eintritt: employee.eintritt,
-    ueberlassen: employee.ueberlassen,
-    status: <EmployeeStatusTag status={employee.status} />,
-    actions: (
-      <EmployeeRowActions
-        employee={employee}
-        onEdit={onEdit}
-        onView={onView}
-        onDelete={onDelete}
-      />
-    ),
-  }));
+  const data = useMemo(
+    () =>
+      employees.map((employee) => ({
+        id: employee.id,
+        name: (
+          <Stack direction="row" gap="sm" align="center">
+            <Avatar
+              name={`${employee.vorname} ${employee.nachname}`}
+              image={employee.image}
+              type={employee.image ? "image" : "initials"}
+              size="sm"
+            />
+            <Typography variant="body" size="md">
+              {employee.nachname}
+            </Typography>
+          </Stack>
+        ),
+        vorname: employee.vorname,
+        beruf: employee.beruf,
+        telefon: employee.telefon,
+        plz: employee.plz,
+        eintritt: employee.eintritt,
+        ueberlassen: employee.ueberlassen,
+        status: <EmployeeStatusTag status={employee.status} />,
+        actions: (
+          <EmployeeRowActions
+            employee={employee}
+            onEdit={onEdit}
+            onView={onView}
+            onDelete={onDelete}
+          />
+        ),
+      })),
+    [employees, onEdit, onView, onDelete],
+  );
 
   return (
     <Table
