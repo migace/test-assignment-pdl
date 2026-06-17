@@ -13,5 +13,101 @@
   "user": {
     "guest": "Gast",
     "subtitle": "Code Challenge"
+  },
+  "common": {
+    "error": {
+      "title": "Etwas ist schiefgelaufen",
+      "description": "Die Daten konnten nicht geladen werden. Bitte versuchen Sie es erneut.",
+      "retry": "Erneut versuchen"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "description": "Überblick über Ihre HR-Kennzahlen und aktuelle Aktivitäten.",
+    "actions": {
+      "viewEmployees": "Mitarbeitende anzeigen"
+    },
+    "announcement": "Willkommen zurück! Es gibt 8 neue Bewerbungen und 3 anstehende Vorstellungsgespräche diese Woche.",
+    "kpis": {
+      "employees": "Mitarbeitende",
+      "positions": "Offene Stellen",
+      "onboarding": "Im Onboarding",
+      "leave": "Abwesend"
+    },
+    "sections": {
+      "activity": "Letzte Aktivitäten",
+      "upcoming": "Anstehende Termine",
+      "onboarding": "Onboarding-Fortschritt"
+    },
+    "activity": {
+      "signedContract": "hat den Vertrag unterschrieben",
+      "completedOnboarding": "hat das Onboarding abgeschlossen",
+      "submittedLeave": "hat einen Urlaubsantrag eingereicht",
+      "newApplication": "hat sich beworben"
+    },
+    "time": {
+      "hoursAgo": "vor 2 Stunden",
+      "yesterday": "Gestern",
+      "daysAgo": "vor 3 Tagen",
+      "hoursAgo2": "vor 5 Stunden"
+    },
+    "upcoming": {
+      "interview": "Vorstellungsgespräch mit Sarah Klein",
+      "probationEnd": "Ende der Probezeit – Jonas Abt",
+      "teamMeeting": "Team-Meeting Produktion",
+      "training": "Schulung Arbeitssicherheit"
+    },
+    "tags": {
+      "recruiting": "Recruiting",
+      "hr": "HR",
+      "team": "Team",
+      "learning": "Weiterbildung"
+    },
+    "onboarding": {
+      "documents": "Dokumente",
+      "training": "Schulungen"
+    }
+  },
+  "employees": {
+    "title": "Mitarbeitende",
+    "description": "Verwalten Sie alle Mitarbeitenden und filtern Sie nach Ihren Kriterien.",
+    "table": {
+      "title": "Alle Mitarbeitenden ({{count}})",
+      "empty": "Keine Mitarbeitenden gefunden."
+    },
+    "columns": {
+      "name": "Name",
+      "vorname": "Vorname",
+      "beruf": "Beruf",
+      "telefon": "Telefonnummer",
+      "plz": "Postleitzahl",
+      "eintritt": "Eintrittsdatum",
+      "ueberlassen": "Überlassen bis",
+      "status": "Status",
+      "actions": "Aktionen"
+    },
+    "status": {
+      "mitarbeiter": "Mitarbeiter",
+      "bewerber": "Bewerber",
+      "ehemalig": "ehem. Mitarbeiter",
+      "zukuenftig": "zuk. Mitarbeiter",
+      "bewerberCockpit": "Bewerber-Cockpit"
+    },
+    "filters": {
+      "search": "Nach Name suchen",
+      "beruf": "Beruf",
+      "plz": "Postleitzahl",
+      "eintritt": "Eintrittsdatum",
+      "ueberlassen": "Überlassen bis",
+      "status": "Status",
+      "columns": "Spalten",
+      "reset": "Filter zurücksetzen"
+    },
+    "actions": {
+      "menu": "Aktionen",
+      "edit": "Bearbeiten",
+      "view": "Details anzeigen",
+      "delete": "Löschen"
+    }
   }
 }

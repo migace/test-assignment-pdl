@@ -13,5 +13,101 @@
   "user": {
     "guest": "Guest",
     "subtitle": "Code Challenge"
+  },
+  "common": {
+    "error": {
+      "title": "Something went wrong",
+      "description": "The data could not be loaded. Please try again.",
+      "retry": "Try again"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "description": "An overview of your HR metrics and recent activity.",
+    "actions": {
+      "viewEmployees": "View employees"
+    },
+    "announcement": "Welcome back! There are 8 new applications and 3 upcoming interviews this week.",
+    "kpis": {
+      "employees": "Employees",
+      "positions": "Open positions",
+      "onboarding": "In onboarding",
+      "leave": "On leave"
+    },
+    "sections": {
+      "activity": "Recent activity",
+      "upcoming": "Upcoming events",
+      "onboarding": "Onboarding progress"
+    },
+    "activity": {
+      "signedContract": "signed the contract",
+      "completedOnboarding": "completed onboarding",
+      "submittedLeave": "submitted a leave request",
+      "newApplication": "submitted an application"
+    },
+    "time": {
+      "hoursAgo": "2 hours ago",
+      "yesterday": "Yesterday",
+      "daysAgo": "3 days ago",
+      "hoursAgo2": "5 hours ago"
+    },
+    "upcoming": {
+      "interview": "Interview with Sarah Klein",
+      "probationEnd": "End of probation – Jonas Abt",
+      "teamMeeting": "Production team meeting",
+      "training": "Workplace safety training"
+    },
+    "tags": {
+      "recruiting": "Recruiting",
+      "hr": "HR",
+      "team": "Team",
+      "learning": "Learning"
+    },
+    "onboarding": {
+      "documents": "Documents",
+      "training": "Training"
+    }
+  },
+  "employees": {
+    "title": "Employees",
+    "description": "Manage all employees and filter them by your criteria.",
+    "table": {
+      "title": "All employees ({{count}})",
+      "empty": "No employees found."
+    },
+    "columns": {
+      "name": "Name",
+      "vorname": "First name",
+      "beruf": "Profession",
+      "telefon": "Phone number",
+      "plz": "Postal code",
+      "eintritt": "Start date",
+      "ueberlassen": "Assigned until",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "status": {
+      "mitarbeiter": "Employee",
+      "bewerber": "Applicant",
+      "ehemalig": "Former employee",
+      "zukuenftig": "Future employee",
+      "bewerberCockpit": "Applicant cockpit"
+    },
+    "filters": {
+      "search": "Search by name",
+      "beruf": "Profession",
+      "plz": "Postal code",
+      "eintritt": "Start date",
+      "ueberlassen": "Assigned until",
+      "status": "Status",
+      "columns": "Columns",
+      "reset": "Reset filters"
+    },
+    "actions": {
+      "menu": "Actions",
+      "edit": "Edit",
+      "view": "View details",
+      "delete": "Delete"
+    }
   }
 }
